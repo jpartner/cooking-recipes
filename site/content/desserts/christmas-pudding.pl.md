@@ -7,6 +7,8 @@ weight: 8
 
 Ciemny, bogaty, mocno zakrapiany angielski pudding świąteczny gotowany na parze, dostosowany do składników dostępnych w Polsce. Przepis na **dwa puddingi w formach 2 litrowych** (ok. 4kg masy), każdy na 10–12 osób. Zrób je co najmniej 3–4 tygodnie przed świętami, żeby zdążyły dojrzeć.
 
+Bogatszą, luksusową wersję z daktylami, figami, sherry PX i koniakiem znajdziesz w przepisie na [luksusowy christmas pudding]({{< relref "/desserts/christmas-pudding-luxury" >}}).
+
 ## Namoczone owoce (dzień wcześniej)
 
 | Składnik | Ilość |

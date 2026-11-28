@@ -7,6 +7,8 @@ weight: 8
 
 Dark, rich, boozy steamed Christmas pudding, adapted for ingredients you can buy in Poland. Makes **two 2 litre puddings** (about 4kg of mixture), each serving 10–12. Make them at least 3–4 weeks before Christmas so they have time to mature.
 
+For a richer, high-end version with dates, figs, PX sherry and cognac, see the [luxury Christmas pudding]({{< relref "/desserts/christmas-pudding-luxury" >}}).
+
 ## Fruit soak (night before)
 
 | Ingredient | Amount |
